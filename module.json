@@ -1,0 +1,36 @@
+{
+  "id": "nova-encounter-director",
+  "title": "Nova Encounter Director",
+  "description": "Pick an encounter, mark a place on any map, preview it in private, arm it. Your players step on the bridge, the bridge cracks, and you decide what happens next. No macros. Free, with three presets and a ready-made scene.",
+  "version": "0.9.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "NovaScripts",
+      "url": "https://www.patreon.com/cw/novascripts"
+    }
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "socket": true,
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/director.css"
+  ],
+  "url": "https://github.com/NovaScriptsVTT/nova-encounter-director",
+  "manifest": "https://github.com/NovaScriptsVTT/nova-encounter-director/releases/latest/download/module.json",
+  "download": "https://github.com/NovaScriptsVTT/nova-encounter-director/releases/download/v0.9.0/nova-encounter-director-0.9.0.zip",
+  "bugs": "https://github.com/NovaScriptsVTT/nova-encounter-director/issues",
+  "readme": "https://github.com/NovaScriptsVTT/nova-encounter-director#readme"
+}
